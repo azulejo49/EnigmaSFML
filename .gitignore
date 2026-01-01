@@ -1,0 +1,36 @@
+# Executable files
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Visual Studio / IDE files
+*.vcxproj*
+*.sln
+*.user
+*.log
+*.vs/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary or build folders
+/build/
+/bin/
+/Debug/
+/Release/
+
+# SFML compiled libraries (optional if you distribute separately)
+sfml-*.dll
